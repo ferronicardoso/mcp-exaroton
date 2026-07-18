@@ -1,0 +1,12 @@
+node_modules/
+*.env
+.env.local
+
+# Contains the real Exaroton API token used for local testing
+.mcp.json
+
+# Keep dist/ in the repo to support npx github:user/repo without a local build
+# dist/
+dist-test/
+/.claude
+/openspec
